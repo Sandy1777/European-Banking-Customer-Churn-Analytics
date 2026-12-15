@@ -3,9 +3,9 @@ import pandas as pd
 import numpy as np
 import plotly.express as px
 import streamlit as st
-
 ROOT = Path(__file__).resolve().parent
-DATA = ROOT / "data" / "European_Bank.csv"
+DATA = ROOT / "European_Bank.csv"
+
 st.set_page_config(page_title="European Banking | Churn Analytics", page_icon="🏦", layout="wide")
 
 @st.cache_data
